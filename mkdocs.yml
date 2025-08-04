@@ -1,0 +1,11 @@
+site_name: BNHO WGV Datenschutzkonzept
+theme:
+  name: material
+  language: de
+
+nav:
+  - Start: index.md
+  - Datenschutzkonzept: datenschutzkonzept.md
+  - Download: downloads/downloads.md
+plugins:
+  - search

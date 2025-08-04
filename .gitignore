@@ -1,0 +1,118 @@
+# fluxo.io – Universal .gitignore
+# Erstellt: 2025 – by fluxo.io
+
+#############################
+# System-/Editor-Dateien
+#############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#############################
+# Node.js / NPM / Webpack
+#############################
+node_modules/
+jspm_packages/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.tgz
+.pnp.*
+.pnp
+.eslintcache
+.cache/
+.nyc_output/
+dist/
+build/
+.webpack/
+.vite/
+.typings/
+*.tsbuildinfo
+
+#############################
+# Python / Flask / venv
+#############################
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+venv/
+.venv/
+.python-version
+
+#############################
+# PHP
+#############################
+vendor/
+composer.lock
+
+#############################
+# Electron / Forge
+#############################
+out/
+release/
+*.db
+*.asar
+
+#############################
+# Coverage / Testing
+#############################
+coverage/
+*.lcov
+.nyc_output/
+reports/
+test-results/
+
+#############################
+# Env-Dateien
+#############################
+.env
+.env.*
+!.env.example
+
+#############################
+# Zertifikate & Schlüssel
+#############################
+certs/
+*.pem
+*.key
+*.crt
+
+#############################
+# App-spezifisch: Dashboard Static Build
+#############################
+/app/static/css/*
+/app/static/js/*
+!app/static/css/.keep
+!app/static/js/.keep
+
+#############################
+# Exporte & Importe
+#############################
+exports/
+imports/
+notes/
+.notes
+
+#############################
+# Temporäres & Laufzeit
+#############################
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+#############################
+# Optional: Backup-Dateien
+#############################
+*.bak
+*.orig
+*.old
+
+# Ende – fluxo.io
